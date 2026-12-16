@@ -35,44 +35,23 @@ export const devices = [{
   name: 'realme Buds T310',
   icon: <Headphones className="size-4" />
 }];
-export const webExtensions = [{
-  name: 'Unhook',
-  href: 'https://unhook.app/'
-}, {
-  name: 'uBlock Origin',
-  href: 'https://ublockorigin.com/'
-}, {
-  name: 'React Developer Tools',
-  href: 'https://chromewebstore.google.com/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en'
-}, {
-  name: 'daily.dev',
-  href: 'https://daily.dev/'
-}, {
-  name: 'Grammarly',
-  href: 'https://www.grammarly.com/'
-}, {
-  name: 'Wappalyzer',
-  href: 'https://www.wappalyzer.com/'
-}, {
-  name: 'ColorZilla',
-  href: 'https://chromewebstore.google.com/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp?hl=en'
-}];
+export const webExtensions = [];
 export const software = [{
-  name: 'Dia',
-  href: 'https://www.diabrowser.com/'
+  name: 'Visual Studio Code',
+  href: 'https://code.visualstudio.com/'
+}, {
+  name: 'Antigravity',
+  href: 'https://antigravity.google/'
+}, {
+  name: 'Postman',
+  href: 'https://www.postman.com/downloads/'
 }, {
   name: 'Notion',
   href: 'https://www.notion.so/desktop'
 }, {
-  name: 'TickTick',
-  href: 'https://ticktick.com/download'
-}, {
-  name: 'OBS Studio',
-  href: 'https://obsproject.com/'
+  name: 'Brave',
+  href: 'https://brave.com/'
 }, {
   name: 'VLC',
   href: 'https://www.videolan.org/vlc/'
-}, {
-  name: 'Ghostty',
-  href: 'https://ghostty.org/'
 }];

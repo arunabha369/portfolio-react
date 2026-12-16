@@ -13,8 +13,6 @@ const Projects = lazy(() => import('@/pages/Projects'));
 const ProjectDetail = lazy(() => import('@/pages/ProjectDetail'));
 const Contact = lazy(() => import('@/pages/Contact'));
 const Resume = lazy(() => import('@/pages/Resume'));
-const Setup = lazy(() => import('@/pages/Setup'));
-const Journey = lazy(() => import('@/pages/Journey'));
 const WorkExperience = lazy(() => import('@/pages/WorkExperience'));
 const Gears = lazy(() => import('@/pages/Gears'));
 const NotFound = lazy(() => import('@/pages/NotFound'));
@@ -66,8 +64,6 @@ function App() {
                         <Route path="/projects/:slug" element={<ProjectDetail />} />
                         <Route path="/contact" element={<Contact />} />
                         <Route path="/resume" element={<Resume />} />
-                        <Route path="/setup" element={<Setup />} />
-                        <Route path="/journey" element={<Journey />} />
                         <Route path="/work-experience" element={<WorkExperience />} />
                         <Route path="/gears" element={<Gears />} />
                         <Route path="/books" element={<Books />} />

@@ -4,7 +4,7 @@ import { heroConfig } from './Hero';
 export const siteConfig = {
   name: heroConfig.name,
   title: 'Arunabha Banerjee | Full Stack Developer',
-  description: 'Sleek Portfolio Template by @arunabha369',
+  description: 'Full stack developer in Kolkata building web apps with React, Next.js, Node.js and PostgreSQL. Creator of Puja Parikrama and co-founder of Grow With Hustler.',
   url: process.env.NEXT_PUBLIC_URL || 'http://localhost:3000',
   ogImage: '/meta/opengraph-image.png',
   author: {
@@ -74,13 +74,6 @@ export const pageMetadata = {
     twitterCard: 'summary_large_image'
   },
   // Setup page
-  '/setup': {
-    title: 'Setup Guide - VS Code Configuration',
-    description: 'Complete guide to setting up VS Code with my preferred configuration, extensions, and fonts for optimal development.',
-    keywords: ['vscode', 'setup', 'configuration', 'extensions', 'development environment', 'guide'],
-    ogImage: '/meta/setup.png',
-    twitterCard: 'summary_large_image'
-  }
 };
 
 // Helper function to get metadata for a specific page

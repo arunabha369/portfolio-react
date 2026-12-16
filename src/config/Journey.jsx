@@ -5,11 +5,6 @@ export const developmentItems = [{
   description: 'Productivity Tools, Gears i use to get my work done.',
   icon: Laptop,
   href: '/gears'
-}, {
-  name: 'VS Code / Cursor Setup',
-  description: 'VS Code / Cursor Setup i use daily.',
-  icon: Monitor,
-  href: '/setup'
 }];
 
 export const personalItems = [{
