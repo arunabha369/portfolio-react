@@ -55,7 +55,7 @@ export default function GearsPage() {
       </div>
 
       {/* Web Extensions Section */}
-      <div className="space-y-4 pt-10">
+      {webExtensions.length > 0 && <div className="space-y-4 pt-10">
         <div className="flex items-center gap-4">
           <div className="bg-muted flex items-center justify-center rounded-md border border-black/10 p-2 text-[#736F70] dark:border-white/10">
             <Puzzle className="size-4" />
@@ -77,7 +77,7 @@ export default function GearsPage() {
             </div>
           </div>)}
         </div>
-      </div>
+      </div>}
 
       {/* Software Section */}
       <div className="space-y-4 pt-10">
