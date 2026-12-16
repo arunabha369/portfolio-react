@@ -1,15 +1,46 @@
-
 ---
-title: "Puja Parikrama v2"
-description: "Plan your perfect Durga Puja journey! 🎉 Puja Parikrama Planner is a web app that helps you discover pandals, generate smart itineraries, explore interactive maps, and save/share your personalized Puja plan."
-date: "2024-10-01"
+title: "Puja Parikrama"
+description: "A free festival guide and route planner for Kolkata's Durga Puja and Chandannagar's Jagadhatri Puja, on the web and Android. 20,091 users in the 2026 season: 671 pandals, 116 ready-made walking routes, live crowd reports and offline maps."
+date: "2025-09-15"
 technologies: 
+  - "Next.js"
+  - "TypeScript"
   - "React"
-  - "JavaScript"
-  - "Netlify"
-github: "https://github.com/arunabha369/puja-parikrama-v2"
-live: "https://pujaparikrama.in"
+  - "Capacitor"
+  - "MapLibre"
+  - "Firebase"
+live: "https://www.pujaparikrama.in"
 isPublished: true
 isWorking: true
 featured: true
 ---
+## What it is
+
+Puja Parikrama is a free festival guide and route planner for Kolkata's Durga Puja and Chandannagar's Jagadhatri Puja. It runs in the browser and as an Android app on Google Play. I build and run it myself.
+
+## 2026 season
+
+- **20,091 users**, 28 times the year before
+- **3,637** Android installs and **4,124** Google sign-ins
+- **2,199** users on the peak day
+- **58%** of sessions came from search, and 614 users found it through ChatGPT and other AI assistants
+
+## Features
+
+- **671 pandals** across 8 districts, with the nearest metro for every stop
+- A **route planner** that gives arrival times, plus **116 ready-made walking routes**
+- **Live crowd and rain reports**, accepted only from people within 500 m of the pandal
+- **Live location sharing** for groups of up to 8
+- **Offline maps** for when the network drops in the crowds
+- The app opens on whichever festival is in season: Durga Puja, Kali Puja or Jagadhatri Puja
+
+## How it is built
+
+- **Next.js** with TypeScript, exported as a static site and served from Cloudflare
+- **Capacitor** wraps the same code as the Android app
+- **MapLibre** with OpenFreeMap vector tiles, and Leaflet
+- **Firebase** Authentication (Google sign-in) and Firestore for live reports and groups
+
+It started in 2025 as a vanilla JavaScript app with Leaflet, Firebase sign-in and PDF itineraries, used by 700+ people. In 2026 I rebuilt it from scratch with Next.js and Capacitor.
+
+The source code is private.

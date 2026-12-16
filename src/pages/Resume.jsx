@@ -1,4 +1,5 @@
 import Container from '@/components/common/Container';
+import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
 import { generateMetadata as getMetadata } from '@/config/Meta';
 import { resumeConfig } from '@/config/Resume';
@@ -31,10 +32,18 @@ export default function ResumePage() {
         <p className="text-muted-foreground mx-auto max-w-2xl text-lg">
           My resume.
         </p>
+        <div className="flex justify-center gap-3">
+          <Button asChild>
+            <a href={resumeConfig.url} download={resumeConfig.fileName}>Download PDF</a>
+          </Button>
+          <Button asChild variant="outline">
+            <a href={resumeConfig.url} target="_blank" rel="noopener noreferrer">Open in new tab</a>
+          </Button>
+        </div>
       </div>
       <Separator />
       <div className="mx-auto max-w-2xl">
-        <iframe src={resumeConfig.url} className="min-h-screen w-full"></iframe>
+        <iframe src={`${resumeConfig.url}#view=FitH`} title="Arunabha Banerjee resume" className="min-h-screen w-full rounded-md border"></iframe>
       </div>
     </div>
   </Container>;

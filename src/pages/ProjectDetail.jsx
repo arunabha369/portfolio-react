@@ -181,6 +181,9 @@ export default function ProjectCaseStudyPage() {
             >
               {readmeContent}
             </ReactMarkdown>
+          ) : !frontmatter.github && caseStudy.content ? (
+            // Private repositories have no README to fetch: show the write-up from the .mdx file instead
+            <caseStudy.content />
           ) : (
             <div className="p-4 bg-muted/50 rounded-lg text-center">
               <p>No detailed documentation available.</p>

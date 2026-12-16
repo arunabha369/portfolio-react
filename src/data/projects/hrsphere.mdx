@@ -1,18 +1,32 @@
-
 ---
 title: "HRSphere"
-description: "A scalable Human Resource Management System that streamlines core HR processes — from employee records and attendance to recruitment, payroll, and performance."
-date: "2024-03-20"
+description: "An HR system for small and mid-sized companies: geofenced attendance, one-click payroll with PDF payslips, leave, expenses, a 6-stage hiring pipeline and reports, with end-to-end API tests run in CI."
+date: "2025-11-01"
 technologies: 
   - "React"
   - "Node.js"
-  - "MongoDB"
   - "Express"
+  - "MongoDB"
   - "Tailwind CSS"
-github: "https://github.com/arunabha369/HRSphere"
 live: "https://hrsphere.arunabha.dev/"
 isPublished: true
-isWorking: false
+isWorking: true
 featured: true
 ---
+## What it is
 
+HRSphere is an HR system for small and mid-sized companies. It keeps employee records, attendance, leave, payroll, recruitment, performance reviews, assets, expenses and training in one app, with separate access for employees, HR and admins.
+
+## Highlights
+
+- **Geofenced attendance:** check-ins are verified against the office location; each record stores its distance from the office, and late arrivals and half days are marked automatically
+- **Payroll** runs for every employee in one action and is safe to re-run; employees download their own payslips as PDFs
+- **Leave, expense and recruitment workflows**, including a 6-stage hiring pipeline, with the rules enforced on the server: no overlapping leave, no over-drawn balances, no approving your own request
+- **Reports** with live charts and CSV export for seven datasets
+- **End-to-end API test suites** covering every route, permissions and security (password reset, session invalidation, rate limiting), run in CI against a MongoDB container
+
+## Stack
+
+React 19, Vite, Tailwind CSS, Node.js, Express 5, MongoDB with Mongoose, and JWT authentication.
+
+The source code is private; the live app is open at [hrsphere.arunabha.dev](https://hrsphere.arunabha.dev/).

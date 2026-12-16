@@ -1,3 +1,5 @@
 export const resumeConfig = {
-  url: 'https://drive.google.com/file/d/1eapnXDyf9t8XSzUWsVoH0Ljvx_T5bv7M/preview'
+  // Built from resume/resume.html (see the note at the top of that file).
+  url: '/Arunabha_Banerjee_Resume.pdf',
+  fileName: 'Arunabha_Banerjee_Resume.pdf'
 };

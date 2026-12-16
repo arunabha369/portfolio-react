@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<!-- Source of public/Arunabha_Banerjee_Resume.pdf. Rebuild with:
+     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --no-pdf-header-footer \
+       --print-to-pdf=public/Arunabha_Banerjee_Resume.pdf resume/resume.html -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Arunabha Banerjee - Resume</title>
+<style>
+  @page { size: A4; margin: 9mm 12mm 8mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 9.1pt; line-height: 1.32; color: #1a1a1a; }
+  a { color: inherit; text-decoration: none; }
+  header { text-align: center; margin-bottom: 5pt; }
+  h1 { font-size: 21pt; letter-spacing: 0.5pt; margin: 0 0 2pt; font-weight: 700; }
+  .tagline { font-size: 10pt; color: #333; margin-bottom: 3pt; }
+  .contact { font-size: 8.9pt; color: #333; }
+  .contact span + span::before { content: "  |  "; color: #999; white-space: pre; }
+  h2 { font-size: 10pt; text-transform: uppercase; letter-spacing: 1pt; margin: 7pt 0 2.5pt; padding-bottom: 1.5pt; border-bottom: 1px solid #222; color: #111; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; }
+  .role { font-weight: 700; font-size: 9.8pt; }
+  .role .org { font-weight: 400; }
+  .meta { color: #444; font-size: 8.9pt; white-space: nowrap; }
+  .stack { color: #444; font-size: 8.7pt; font-style: italic; }
+  ul { margin: 1pt 0 3.5pt; padding-left: 12pt; }
+  li { margin: 0.6pt 0; }
+  p { margin: 0; }
+  .summary { margin-top: 1pt; }
+  .skills p { margin: 0.8pt 0; }
+  .skills b { display: inline-block; min-width: 82pt; }
+  .item { margin-bottom: 1.5pt; }
+</style>
+</head>
+<body>
+<header>
+  <h1>ARUNABHA BANERJEE</h1>
+  <div class="tagline">Full Stack Developer &nbsp;·&nbsp; React, Next.js, Node.js, TypeScript, PostgreSQL &nbsp;·&nbsp; Kolkata, India</div>
+  <div class="contact">
+    <span><a href="mailto:arunabhabanerjee5@gmail.com">arunabhabanerjee5@gmail.com</a></span><span>+91 96477 88326</span><span><a href="https://arunabha.dev">arunabha.dev</a></span><span><a href="https://www.linkedin.com/in/arunabha369/">linkedin.com/in/arunabha369</a></span><span><a href="https://github.com/arunabha369">github.com/arunabha369</a></span>
+  </div>
+</header>
+
+<h2>Summary</h2>
+<p class="summary">Full-stack developer who ships products people use: I built and run Puja Parikrama, a festival guide used by 20,091 people in 2026, and co-founded Grow With Hustler, a studio building web apps for small businesses. I work across React and Next.js front ends, Node.js APIs, PostgreSQL, automated tests and deployment.</p>
+
+<h2>Experience</h2>
+<div class="item">
+  <div class="row"><div class="role">Co-Founder &amp; Full Stack Developer <span class="org">· Grow With Hustler</span></div><div class="meta">Jan 2026 – Present · Kolkata</div></div>
+  <ul>
+    <li>Co-founded a software studio (with Akarsh Jha) that builds websites, web apps and SaaS products for small businesses; run client work end to end, from discovery calls and scoping to weekly demos and deployment on Vercel and Supabase.</li>
+    <li><b>Swapno Motors</b> (EV dealership, <a href="https://www.swapnomotors.com">swapnomotors.com</a>): built the public site with live inventory and appointment booking, and <b>Inventory Pro</b>, a console for chassis-level stock, spare parts, battery warranties, invoices and EMI plans. Supabase/PostgreSQL with row-level security; multi-table changes run atomically in Postgres functions.</li>
+    <li><b>GymOS</b>: gym management product linking a gym's public website to its staff dashboard: enquiries, enrolment, instalment payments with PDF receipts, QR check-in and WhatsApp reminder drafts in English, Bengali and Hindi, with role-based access for owners, front desk and trainers.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><div class="role">Creator &amp; Developer <span class="org">· Puja Parikrama (<a href="https://www.pujaparikrama.in">pujaparikrama.in</a>)</span></div><div class="meta">Sep 2025 – Present · Kolkata</div></div>
+  <ul>
+    <li>Built and run a free festival guide and route planner for Durga Puja and Jagadhatri Puja on the web and Android: <b>20,091 users</b> in the 2026 season (28× the year before), <b>3,637 Android installs</b> and 2,199 users on the peak day; 58% of sessions came from search.</li>
+    <li>671 pandals across 8 districts, a route planner with arrival times, 116 ready-made walking routes and the nearest metro for every stop; crowd and rain reports accepted only from within 500 m, live location sharing for groups and offline maps.</li>
+    <li>Rebuilt the 2025 vanilla-JavaScript version in Next.js and TypeScript as a static export, with Capacitor for Android, MapLibre with OpenFreeMap tiles, and Firebase Authentication and Firestore.</li>
+  </ul>
+</div>
+
+<h2>Projects</h2>
+<div class="item">
+  <div class="row"><div class="role">InstaCart <span class="org">· Grocery delivery platform</span></div><div class="stack">React 19, TypeScript, Express 5, Prisma, PostgreSQL, Stripe, Inngest</div></div>
+  <ul><li>Customer, admin and delivery-partner portals; Stripe checkout confirmed by webhook, live rider tracking on a map, OTP-verified delivery, and background jobs that auto-assign a rider and send email notifications.</li></ul>
+</div>
+<div class="item">
+  <div class="row"><div class="role">Aahar Sathi <span class="org">· Indian diet and meal planner (<a href="https://aaharsathi.in">aaharsathi.in</a>)</span></div><div class="stack">Next.js 16, TypeScript, Express 5, PostgreSQL, Vitest</div></div>
+  <ul><li>Personalised 7-day Indian meal plans with calorie and macro targets (Mifflin–St Jeor, Asian-Indian BMI cut-offs), 105 regional recipes, fasting modes including Ekadashi and Ramadan timings, a household mode and web push reminders.</li></ul>
+</div>
+<div class="item">
+  <div class="row"><div class="role">PurohitConnect <span class="org">· Priest booking platform</span></div><div class="stack">Next.js 16, TypeScript, Vitest, Playwright, GitHub Actions</div></div>
+  <ul><li>Three role-based workspaces (families, purohits, admins); unit tests for pricing and booking rules and Playwright end-to-end tests with axe accessibility scans on desktop and mobile, run on every pull request.</li></ul>
+</div>
+<div class="item">
+  <div class="row"><div class="role">HRSphere <span class="org">· HR management system (<a href="https://hrsphere.arunabha.dev">hrsphere.arunabha.dev</a>)</span></div><div class="stack">React 19, Node.js, Express 5, MongoDB, JWT</div></div>
+  <ul><li>Geofenced attendance, one-click payroll that is safe to re-run with PDF payslips, and leave, expense and 6-stage hiring workflows with rules enforced on the server; end-to-end API tests run in CI against a MongoDB container.</li></ul>
+</div>
+<div class="item">
+  <div class="row"><div class="role">Portfolio AI chatbot <span class="org">· RAG assistant on arunabha.dev</span></div><div class="stack">Node.js, LangChain.js, Groq, HNSWLib</div></div>
+  <ul><li>Answers visitors' questions from my own documents: local bge-small embeddings in an HNSWLib vector index, with answers generated by gpt-oss-120b on Groq.</li></ul>
+</div>
+
+<h2>Education</h2>
+<div class="row"><div><b>B.Tech, Computer Science and Business Systems</b> · Techno India University</div><div class="meta">CGPA 8.3/10 (sem. 1–6) · 2022 – 2026</div></div>
+
+<h2>Skills</h2>
+<div class="skills">
+  <p><b>Languages</b>JavaScript, TypeScript, SQL, C++, Java, Python, C</p>
+  <p><b>Frontend</b>React, Next.js, Tailwind CSS, Redux Toolkit, TanStack Query, Vite, Leaflet, MapLibre</p>
+  <p><b>Backend</b>Node.js, Express, REST APIs, Socket.io, JWT and OAuth, Stripe, Inngest</p>
+  <p><b>Data</b>PostgreSQL (Supabase, Neon), MongoDB, Prisma, Firebase and Firestore</p>
+  <p><b>Testing &amp; tools</b>Vitest, Playwright, Supertest, GitHub Actions, Git, Vercel, Capacitor (Android), LangChain.js</p>
+</div>
+
+<h2>Achievements</h2>
+<ul>
+  <li><b>Team Leader, Smart India Hackathon 2025</b> (Heritage &amp; Culture): led our team's entry, Bharat Darshan, and built its frontend.</li>
+</ul>
+</body>
+</html>
